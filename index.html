@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Muhammad Rasyid Ridho - Web & Mobile Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Code Background Effect -->
+    <div class="code-bg" id="codeBg"></div>
+    
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Portofolio<span> - Muhammad Rasyid Ridho</span></a>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hi, I'm <span class="hero-highlight">[Nama Mahasiswa]</span></h1>
+                    <p class="hero-subtitle code-font">Mahasiswa Cybersecurity • Web & Mobile Developer</p>
+                    <p>Saya adalah D-IV Rekayasa Keamanan Siber yang passionate tentang pengembangan perangkat lunak, khususnya dalam bidang web development, mobile development, dan automation testing. Saat ini sedang mencari kesempatan magang untuk mengaplikasikan pengetahuan dan mengembangkan keterampilan lebih lanjut.</p>
+                    
+                    <div class="tech-stack">
+                        <div class="tech-item web-tech">PHP</div>
+                        <div class="tech-item web-tech">JavaScript</div>
+                        <div class="tech-item mobile-tech">Kotlin</div>
+                        <div class="tech-item mobile-tech">Android</div>
+                        <div class="tech-item testing-tech">Selenium</div>
+                        <div class="tech-item testing-tech">Java</div>
+                        <div class="tech-item db-tech">MySQL</div>
+                        <div class="tech-item web-tech">HTML/CSS</div>
+                    </div>
+                    
+                    <div style="margin-top: 2rem; display: flex; gap: 15px;">
+                        <a href="#projects" class="btn">Lihat Proyek</a>
+                        <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <!-- Ganti dengan foto muka kamu -->
+                    <img src="images/profile.jpg" alt="Foto Profil" class="profile-img" id="profileImg">
+                    <!-- Fallback jika gambar tidak ada -->
+                    <div class="profile-img-placeholder" id="profilePlaceholder">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tentang Saya</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Mahasiswa Cybersecurity yang Passionate tentang Development</h3>
+                    <p>Saya adalah mahasiswa semester akhir jurusan Teknik Informatika dengan minat kuat dalam pengembangan perangkat lunak. Selama masa studi, saya telah mengembangkan berbagai proyek mulai dari aplikasi web, aplikasi mobile, hingga automation testing.</p>
+                    <p>Saya memiliki kemampuan analisis yang baik, mampu bekerja dalam tim, dan selalu ingin mempelajari teknologi baru. Saya percaya bahwa pengalaman magang akan memberikan kesempatan untuk mengaplikasikan pengetahuan teori ke dalam praktik nyata di industri.</p>
+                    <p>Saat ini, saya sedang mencari kesempatan magang di bidang software development untuk memperdalam keterampilan dan berkontribusi pada proyek nyata.</p>
+                    
+                    <a href="#contact" class="btn">Hubungi untuk Magang</a>
+                </div>
+                
+                <div class="education-info">
+                    <h3 style="color: var(--primary); margin-bottom: 20px;">Pendidikan</h3>
+                    
+                    <div class="education-item">
+                        <div class="education-year">2023 - Sekarang</div>
+                        <h4>D-IV Rekayasa Keamanan Siber</h4>
+                        <p>Politeknik Negeri Cilacap</p>
+                        <p style="color: var(--gray); font-size: 0.9rem;">IPK: 3.48/4.00</p>
+                    </div>
+                    
+                    <div style="margin-top: 25px;">
+                        <h4 style="color: var(--primary); margin-bottom: 15px;">Keterampilan Lain</h4>
+                        <ul style="list-style: none; color: var(--gray);">
+                            <li style="margin-bottom: 8px; display: flex; align-items: center;">
+                                <i class="fas fa-check" style="color: var(--secondary); margin-right: 10px;"></i>
+                                Problem Solving & Analytical Thinking
+                            </li>
+                            <li style="margin-bottom: 8px; display: flex; align-items: center;">
+                                <i class="fas fa-check" style="color: var(--secondary); margin-right: 10px;"></i>
+                                Teamwork & Collaboration
+                            </li>
+                            <li style="margin-bottom: 8px; display: flex; align-items: center;">
+                                <i class="fas fa-check" style="color: var(--secondary); margin-right: 10px;"></i>
+                                Documentation & Reporting
+                            </li>
+                            <li style="display: flex; align-items: center;">
+                                <i class="fas fa-check" style="color: var(--secondary); margin-right: 10px;"></i>
+                                Adaptability & Quick Learning
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>Keterampilan Teknis</h2>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <div class="skill-icon web-skill">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>HTML5, CSS3, JavaScript</li>
+                        <li>PHP Native & MySQL</li>
+                        <li>Responsive Web Design</li>
+                        <li>CRUD Operations</li>
+                        <li>User Authentication</li>
+                        <li>Session Management</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <div class="skill-icon mobile-skill">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Mobile Development</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>Android Development (Kotlin)</li>
+                        <li>Nested CRUD Operations</li>
+                        <li>RESTful API Integration</li>
+                        <li>User Authentication System</li>
+                        <li>Postman API Testing</li>
+                        <li>Android Studio</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <div class="skill-icon testing-skill">
+                            <i class="fas fa-vial"></i>
+                        </div>
+                        <h3>Automation Testing</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>Selenium WebDriver (Java)</li>
+                        <li>Functional Testing</li>
+                        <li>UI Testing</li>
+                        <li>Regression Testing</li>
+                        <li>Test Case Development</li>
+                        <li>Automated Test Scripts</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <div class="skill-icon db-skill">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>Database & Tools</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>MySQL Database Design</li>
+                        <li>Git & Version Control</li>
+                        <li>Postman API Testing</li>
+                        <li>VS Code & Android Studio</li>
+                        <li>Figma (Basic)</li>
+                        <li>Microsoft Office</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Proyek yang Dikerjakan</h2>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 - E-Commerce -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>E-Commerce Web</h3>
+                        <span class="project-type type-web">Web Development</span>
+                    </div>
+                    
+                    <div class="project-img-container">
+                        <img src="images/e-commerce.jpg" alt="E-Commerce Project" class="project-img" onerror="this.style.display='none'; this.parentElement.querySelector('.project-img-placeholder').style.display='flex';">
+                        <div class="project-img-placeholder web-placeholder">
+                            <i class="fas fa-shopping-cart" style="font-size: 3rem;"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-desc">
+                            <p>Mengembangkan website e-commerce berbasis web menggunakan PHP native dan MySQL dengan fitur autentikasi pengguna lengkap (login, registrasi, lupa password).</p>
+                            <p>Website memiliki halaman utama yang fungsional dengan alur navigasi yang jelas serta pengelolaan data pengguna dan produk melalui database MySQL.</p>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>CRUD</span>
+                            <span>Session</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> View Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 - BMI Calculator -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>BMI Calculator</h3>
+                        <span class="project-type type-web">Frontend Web</span>
+                    </div>
+                    
+                    <div class="project-img-container">
+                        <img src="images/bmi-calculator.jpg" alt="BMI Calculator Project" class="project-img" onerror="this.style.display='none'; this.parentElement.querySelector('.project-img-placeholder').style.display='flex';">
+                        <div class="project-img-placeholder web-placeholder">
+                            <i class="fas fa-weight" style="font-size: 3rem;"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-desc">
+                            <p>Mengembangkan website sederhana BMI (Body Mass Index) Calculator menggunakan HTML, CSS, dan JavaScript untuk menghitung indeks massa tubuh berdasarkan input berat dan tinggi badan pengguna.</p>
+                            <p>Website ini memiliki antarmuka sederhana dan responsif dengan validasi input dasar serta perhitungan BMI secara real-time di sisi klien.</p>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Responsive</span>
+                            <span>DOM Manipulation</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> View Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 - SIREMABA -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>SIREMABA Mobile</h3>
+                        <span class="project-type type-mobile">Android App</span>
+                    </div>
+                    
+                    <div class="project-img-container">
+                        <img src="images/siremaba.jpg" alt="SIREMABA Mobile Project" class="project-img" onerror="this.style.display='none'; this.parentElement.querySelector('.project-img-placeholder').style.display='flex';">
+                        <div class="project-img-placeholder mobile-placeholder">
+                            <i class="fas fa-university" style="font-size: 3rem;"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-desc">
+                            <p>Mengembangkan aplikasi mobile berbasis Android menggunakan Kotlin dengan sistem autentikasi pengguna (login, registrasi, lupa password).</p>
+                            <p>Aplikasi ini menerapkan konsep CRUD bertingkat (nested CRUD) yang terdiri dari data jurusan, program studi (prodi), dan mahasiswa yang saling terhubung secara hierarkis.</p>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span>Kotlin</span>
+                            <span>Android</span>
+                            <span>RESTful API</span>
+                            <span>Postman</span>
+                            <span>Nested CRUD</span>
+                            <span>Authentication</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> View Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 - Automation Testing -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Automation Testing</h3>
+                        <span class="project-type type-testing">Testing</span>
+                    </div>
+                    
+                    <div class="project-img-container">
+                        <img src="images/automation-test.jpg" alt="Automation Testing Project" class="project-img" onerror="this.style.display='none'; this.parentElement.querySelector('.project-img-placeholder').style.display='flex';">
+                        <div class="project-img-placeholder testing-placeholder">
+                            <i class="fas fa-robot" style="font-size: 3rem;"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-desc">
+                            <p>Melakukan automation testing pada website Demoblaze dan Demo Web Shop (Tricentis) menggunakan Selenium WebDriver dengan bahasa Java.</p>
+                            <p>Pengujian mencakup functional testing, UI testing dan regression testing pada fitur-fitur penting seperti autentikasi pengguna, navigasi produk, penambahan item ke keranjang, serta proses checkout.</p>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span>Selenium</span>
+                            <span>Java</span>
+                            <span>Automation</span>
+                            <span>Testing</span>
+                            <span>WebDriver</span>
+                            <span>JUnit</span>
+                        </div>
+                        
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> View Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section - DIPERBARUI -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Hubungi Saya</h2>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Mari Berkolaborasi!</h3>
+                    <p>Saya terbuka untuk kesempatan magang, proyek kolaborasi, atau diskusi tentang teknologi. Jangan ragu untuk menghubungi saya.</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:muhammadrasyidridho33work@gmail.com" class="contact-link">muhammadrasyidridho33work@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Telepon</h4>
+                                <a href="tel:+6281234567890" class="contact-link">+62 851 5622 9809</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer - DIPERBARUI -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="logo" style="margin-bottom: 20px;">Portofolio - <span>Muhammad Rasyid Ridho</span></a>
+                
+                <div class="contact-footer">
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>muhammadrasyidridho33work@gmail.com</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+62 851 5622 9809</span>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <!-- Hanya GitHub yang ditampilkan -->
+                    <a href="https://github.com/usernamekamu" class="social-link" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+                
+                <p class="copyright">© 2023 [Nama Mahasiswa]. Mahasiswa Cybersecurity. | Dibuat dengan HTML, CSS & JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
